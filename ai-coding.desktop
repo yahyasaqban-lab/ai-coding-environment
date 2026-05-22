@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=AI Coding Environment
+Comment=Launch Zellij with Claude, Lazygit, and Yazi
+Exec=ghostty -e zellij --layout ai-coding
+Icon=utilities-terminal
+Terminal=false
+Type=Application
+Categories=Development;Utility;
+Keywords=claude;ai;coding;zellij;terminal;
+StartupNotify=true
